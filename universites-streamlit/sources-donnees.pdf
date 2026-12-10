@@ -1,0 +1,349 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table)
+>> /Border [ 0 0 0 ] /Rect [ 50 535.6098 111.1282 546.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ec.europa.eu/eurostat/api/dissemination/sdmx/3.0/data/dataflow/ESTAT/educ_uoe_fine09/1.0/*?format=csvdata&compress=false)
+>> /Border [ 0 0 0 ] /Rect [ 124.1942 535.6098 173.2998 546.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-statistiques-sur-les-effectifs-d-etudiants-inscrits-par-etablissement-hcp/)
+>> /Border [ 0 0 0 ] /Rect [ 50 450.6098 125.2376 461.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-statistiques-sur-les-effectifs-d-etudiants-inscrits-par-etablissement-hcp/exports/csv)
+>> /Border [ 0 0 0 ] /Rect [ 138.3036 450.6098 187.4092 461.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table)
+>> /Border [ 0 0 0 ] /Rect [ 50 365.6098 111.1282 376.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ec.europa.eu/eurostat/api/dissemination/sdmx/3.0/data/dataflow/ESTAT/demo_pjan/1.0/A.*.*.*.FR?format=csvdata&compress=false)
+>> /Border [ 0 0 0 ] /Rect [ 124.1942 365.6098 205.1658 376.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.education.gouv.fr/explore/dataset/fr-en-proportion-de-bacheliers-dans-une-generation/)
+>> /Border [ 0 0 0 ] /Rect [ 50 280.6098 129.4112 291.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-proportion-de-bacheliers-dans-une-generation/exports/csv)
+>> /Border [ 0 0 0 ] /Rect [ 142.4772 280.6098 191.5828 291.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-taux-poursuite-enseignement-superieur-par-academie/)
+>> /Border [ 0 0 0 ] /Rect [ 50 195.6098 130.9716 206.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-taux-poursuite-enseignement-superieur-par-academie/exports/csv)
+>> /Border [ 0 0 0 ] /Rect [ 144.0376 195.6098 193.1432 206.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.enseignementsup-recherche.gouv.fr/fr/projections-des-effectifs-dans-l-enseignement-superieur-pour-les-rentrees-de-2024-2033-99182)
+>> /Border [ 0 0 0 ] /Rect [ 50 110.6098 120.0112 121.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-05/ni-sies-2025-07---tableaux-et-graphiques-36875.xlsx)
+>> /Border [ 0 0 0 ] /Rect [ 133.0772 110.6098 234.945 121.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 
+  15 0 R 16 0 R ] /Contents 41 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 40 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-operateurs-indicateurs-financiers/)
+>> /Border [ 0 0 0 ] /Rect [ 50 647.6098 181.647 658.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-operateurs-indicateurs-financiers/exports/csv)
+>> /Border [ 0 0 0 ] /Rect [ 194.713 647.6098 243.8186 658.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.insee.fr/fr/statistiques/serie/001759970)
+>> /Border [ 0 0 0 ] /Rect [ 50 548.6098 168.6092 559.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001759970)
+>> /Border [ 0 0 0 ] /Rect [ 181.6752 548.6098 279.3694 559.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.insee.fr/fr/statistiques/8330913)
+>> /Border [ 0 0 0 ] /Rect [ 292.4354 548.6098 416.2616 559.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-enseignants-titulaires-esr-public/)
+>> /Border [ 0 0 0 ] /Rect [ 50 449.6098 131.4886 460.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-titulaires-esr-public/exports/csv?where=rentree%3D2020)
+>> /Border [ 0 0 0 ] /Rect [ 144.5546 449.6098 165.4602 460.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-titulaires-esr-public/exports/csv?where=rentree%3D2021)
+>> /Border [ 0 0 0 ] /Rect [ 178.5262 449.6098 199.4318 460.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-titulaires-esr-public/exports/csv?where=rentree%3D2022)
+>> /Border [ 0 0 0 ] /Rect [ 212.4978 449.6098 233.4034 460.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-titulaires-esr-public/exports/csv?where=rentree%3D2023)
+>> /Border [ 0 0 0 ] /Rect [ 246.4694 449.6098 267.375 460.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-titulaires-esr-public/exports/csv?where=rentree%3D2024)
+>> /Border [ 0 0 0 ] /Rect [ 280.441 449.6098 301.3466 460.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-enseignants-nonpermanents-esr-public/)
+>> /Border [ 0 0 0 ] /Rect [ 50 350.6098 131.4886 361.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-nonpermanents-esr-public/exports/csv?where=rentree%3D2020)
+>> /Border [ 0 0 0 ] /Rect [ 144.5546 350.6098 165.4602 361.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-nonpermanents-esr-public/exports/csv?where=rentree%3D2021)
+>> /Border [ 0 0 0 ] /Rect [ 178.5262 350.6098 199.4318 361.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-nonpermanents-esr-public/exports/csv?where=rentree%3D2022)
+>> /Border [ 0 0 0 ] /Rect [ 212.4978 350.6098 233.4034 361.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-nonpermanents-esr-public/exports/csv?where=rentree%3D2023)
+>> /Border [ 0 0 0 ] /Rect [ 246.4694 350.6098 267.375 361.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+34 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-enseignants-nonpermanents-esr-public/exports/csv?where=rentree%3D2024)
+>> /Border [ 0 0 0 ] /Rect [ 280.441 350.6098 301.3466 361.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+35 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://universites-francaises-2015-2024.excellentrowan16.chatgpt.site/)
+>> /Border [ 0 0 0 ] /Rect [ 50 187.6098 157.6394 198.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+36 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://universites-francaises-2015-2024.excellentrowan16.chatgpt.site/code-dashboard.zip)
+>> /Border [ 0 0 0 ] /Rect [ 170.7054 187.6098 337.8938 198.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+37 0 obj
+<<
+/Annots [ 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 
+  28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R ] /Contents 42 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 40 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+38 0 obj
+<<
+/PageMode /UseNone /Pages 40 0 R /Type /Catalog
+>>
+endobj
+39 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261208170436+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261208170436+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Sources des donn\351es du tableau de bord) /Trapped /False
+>>
+endobj
+40 0 obj
+<<
+/Count 2 /Kids [ 17 0 R 37 0 R ] /Type /Pages
+>>
+endobj
+41 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2227
+>>
+stream
+Gb!#\gMYb*&:Ml+bbK@oW?QJ7Cf@5;O=eo5.JaUk?mOH7+\Sg`"jPrn%!D(dNNtE@?r8&+'T,#C3G6X!$lo2cbg0f-n6lXl/f?>Qb;D!"p0`.ToB"Yd1Y[%>me^D`3-*dkCcCM#&#%^IFW\Tb)omuMDt#XMVY<2lEQTlWmW.tG/$8)`f4Q#QQ,rE"0,.#O%JMsjiDLt_&lO,,78kL1rrpU7Yl+B39&C"m*jVH2R-b@[Jp<&j%YTs_7o:8b%a@Ifm,8.ceo&:sn<$/q7bA7`Q_o1Tah)t@g=>QXo@;IgmG_l+mkV>%S%B3_='tCX$b3its7tMo_Y7+>HnlZ"%eK-L&%KNj")u<MfE"*hBYjc.3IVYSbfFjnpCa(Tj5V9`FI<0>BObZ6QPOjA@A[BNW5V+N7>$*S_9<sX.NLkl"R[>:_r[:,&--;Z@Q<BZ>Lr<?#%2TtlWV0ZA@RejP)phH"+bXD:GKb/cle$9JW%M!DSU.L)/UcR[)N]mpcK;!Gk[,W7.V)7jrmZ[W)\sqOL9?]J!NN'CM7IJ.;bGd__iY(5n">u0qhk7F_0P>7:$)pB%ROSA^Zh8?e+^/P7U#phTP:R-'8m(^q".tOc/R/9@/Zu_/l80P_K58UHoSD`>-p,Fh'%lL%@4Q!%KEq#rgjHMiG)6oBGfZR-+'0A%kf,CksufWhP^l6'^c3;Pf66kiu+dI\5f@lE%*ZB(_3!Mc/\:20OPFaI%'+W=jJ>#0)^VK:4Jph"JP9*?5k>45?kEL2etcP#YH%eQV(_M=!\qNC*-f[-FBMkZZL!?oVDb]O#@5#inXD&G'=/M=Qd\g.mpTK[Q>_GU0S\aL-*K[dM5>OH+:"[@Dl1#s^+57#Yq`]4ZpM:IUOHAV.4$SdJJK;3ONl7=C[eOL]Z7dASFT+oS+#gCc<48X1Me!ScU:&g1()!NAaA+_8KZ@SQ]9jZJt;fDQ6ZE;SlNa"OsiE?DX1At*d65l7(f!rj0bplWUP0oW`c.%GN@k_MuNQJFaJEL5`f/IH)_.c\mRg2(O/D4YBN4,7b:VQpXgoX+ZQ2OQ>`lSXf9Xh2/@n&Z39/$7o6Nbd+%_o]<sXt6P&MdiQ*D9@QdUp6"<QL#c!W?jV-C9*,.+ae[NLY[8Mb.#=V"i5!6B&P2urb&sT7:ADrZ3P"m@=au(%6)W+A!%k6Pb_+b2Pj+udL)2,&S$0%WeS??'&8fOFq2\a(Rp[*\R$TD7fL8+;9pLP9QVnncJ92;?=9n/78,EIOPm>JC@14.Q!:<qZL_=!354/l?G;[lr>Ls'k=*-=gX*F?M]prDD%t[+is%Tu\tSLO0qV@P?!#drGM/A59qtsS#EpV2VC7qX1e'kJ^1gdk9G)09jc0RTgu<>JP:IH+;QS%0,(E7+DKJJcld`Mkke<8jITl/+K,ledVA&J^@;"5T]knlXC1OU'[N/Tl1F2W>SoGB'8@=Vg13>H\3d.-!r\SZO<(1T#3sRh_.\;K-=h!XXBYc?bF5CXDoh=3o])I1Y7W.^ngs>_3(ARn;pZmtr)@(1A'>20<(fr&u@#?#0`M(0Z*bJ<o&N9L<?r:B,Ft1D1;.TUNpgJ'*"&:A3edeTH3%`'_D.G8'KQ"tna/>/r&c$jFhqX`GM1`hMU\Bgo0(8j$k'CK\j>Aho[KeN$SEQLlV$8("TK][T1l&5/X@i6@<=D;?1=;Jm7GXQ5dEn*^ls/Xs5KUfAN!\1`fV,$KHjIVQ73P+uLek%L"(S'e:Ld)RT@0*qM@Rb6Q-]!26^SiTjq!ig;,lEErmZ(V[:k"mAWP=b<iJgMp592X)Q]g&'T#(N_rg)56(QMjNsMb&+nol.W%fYVoSA%C%C\nQA4`^TZ4bVIi[\a`c[4UkRF4,`)l($'K-T9bW4(MF$e">`AaSFfn;u<Ehp>?o_VC1lPtRl\68^5P(8"uCO^lFRIs<(qcZXKf+UQH5\@[6n';Ujd,<-H6B3uGY2Xfq)Bp70C0i+NAU@U2N_kCcYPWuj&Be7"LmQ9BB\>36K**HO[W@2pf[lgC`cUCP5Z2'"4iEK&jXsV`*;&L.EHg\N8M*TcK2[J0POG>IM5KO$L.&haah''o\)aQ<ZmXe<uPkT51:GMs^m%W6rB(&(7>^j)$*c*Q0h/Or$$:P-=h*&,lFLdSLkcIka_?l:a\p$e3Y!_@dj)]&"f_?ZBFq0Hao'G$#Vj-/bmN1"kn1>A]o\'(a^%g18>SWOXW;O0)KX6./eMqR%~>endstream
+endobj
+42 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2279
+>>
+stream
+Gb"/'gJ[&k&:N^loU+G9O!VuY`u,.=<&)1OYdG!@D&GheRdt;@Rt\W7DTVDp0FflHDd*nea1<75pGq&E8mM.bk&6\%nnCZZS5MZk=fr(m%O]G@11))M5B&_<AA1hZ(.YMD'??"Kog>JA&)'U[RH$>*3sWKsmIHb\&!kG]m&#jT6>9T[H9TkiXch\pj'a.>d,^Jr+ZYhP7Z\?IlEX9dd(b_)2mW@0B1\^#%L[!T?'l(Ur;h/TE@qPBhhe'eJeOT*YaE</*GQ,CE-S0UHP"mK`5?.NS?hin$r8`b>i&^-cPPXFIkNH-DEUV^isf.?r,b.&GQVm*Vp"Ci&Xluf!.BBQ_Y.C<G[*Ij&6He5b+IYO><FH)5TVe5:1]P%?mHq2P*\t=ct(VdM(J9E!lfZi6"^d%D0Qm#a(8T-!+9Z*88t_O?<NtW<Dn`E9k/1<Oa!\>Ck0K=d<HpW_L[JC8Y(62X!==g;-A_k^l^0K12T8M8=`^E9OS;1moSjDS\TiPa9Om_f%9`WqN.MTaj<drV)l01Ut-_+7BISNoi,kPJnTOsM6rR[;$`>YP95KNAa=4[C'bQtMb9887b5*1p,o[(=gW6i>p>.?=JfLWTb#DDFH`YMKRk)%?P9T5`i5@HWe>9CLg*m%,(O[Un@6U*V!^,n7.$(W(fDa+,H2;e&)"$p!]X6O!Qa-W<[&89RK?"<(D+*UOqm!-A9#&F4-T[&Y@7.tkCWhJ0S_HVjFj7WGh>2mA-$Ttk>"R]IS:01Vbo,bZkIo.__;2*C;eH0q8_KH<8@o9+;b?j0aF6]@fN2=Nk^uH<i)h<n`%kdPH\C$fb^W9L,^dG9$'SB,Bl_F5l;D/bjttN1l922hjiC3+@?"n\hs'>3-=mLfFRc31AD:P5IBKN;@qcPDF=\.kV+"Yf7;)\-"FM+LDIup1@%o5=s&p>6jpk:l<C!IG?UpMA'[n#BB=Fk+YY[I74')bdu\bWq<R?,,Y+M(M]r2pkhe^WF;g;h=kWicE14lYTHd$*(qbX"C*ZCY\2H;:dd>hp&lsW-/Q#OK/TW;]k`=3H/'1=,#Ju.Rfnf>4IFaBe/9\ZKk+be4_is9TDNkr&8J'6m+Y?m%o6KN`I?Zkq$#L]85$Qhu`_%QGAKgbArG(/b4+@89)b:Wc\Of#i?OHTF'jqN&/FPlu+LT_)DR)[14hG2-pr8g?4c0b5MSDkR!roATNF21'_SCe4l?JHiecnJNpouPjC'XbC-_ITWJ3H)0/9+s'f(GB)`Qcrd`T^r(b@J#D?!>92S6+;/`W>I=1U17rp0Y:IH5NtPW=CB_>8%^Y'oJ$OZZFcmKF%SPQ(;;hcXE?#7&e@'fX*`E0Ng8$$]t,uK`/Se$s-32QFY4UftP?/7$Eq:K%f=2PC.<F)C0qBV2\kl8q+*s/NiOdTN*rbS6!I\Yl1B7E$#"k_F2o4d3t1p,j(*tE]$Z:hr0-uUI$MPHku?(6obO-#<Rl6"n34];*QQ$*:A,_XeKe8)oTEj0cE)Zk`5nl"93DqO7B40n_cS&X<HIh6SML6kn'$E'k?GX`irO'nQmr):W<\3haRJNTIl<S.Bl@86pU"K.NfkuJaA3NZZgb=&<l6<lC]Q>2aDXh6fHElW$^rHHd>5&6(1sl1cGp7QtB'0C='o_aZZHK:2WPdH#e2C,`@^"$SoJ!]Hj1iT><UR.[p[<JuoLb2ss[DD'\>45mgLlX!Ff5_`E>n;o7+dhp2Y"a.rY<mXKeW'KD/.s.t'1IA8C!d?]t#m[r_JDP+_i54#2UB9Dp5]`;Fb]jS%lM^r"#i%<'Q<ElqkWVX7a!g/+.$P'A3?C7t^e,qO)Y!?=S=rJ9n8tIkE`K9khBL%H<6CWFZ._fidU:*C4?J*j\/G)TI)TI7WA_YmOm:n^%!skciC2X:%07SU@bU?9YJ/+WcH_I;T6(de0n%PoJY.%Iu>?0C(#bK-0C$M%te]N-nA@8L(-c_2f/03-Z>8sr?*s/][g)F/0[R8?CNjfW_BPX:nd"n[B)Yn3[p/Ysu9\Zt51;AH1D:*-MlY//d57I+";ESt?f67>D`T9<KC"%?i-7`Z5hLtj],<Tb!D*)=`%\:"Ed5:ph[\$X`<N03gi"lnMA57sh2dgIsZo*Al-^\&K%sL&S>cD\qE<QK5:tTn]/p*k)XrJ_Q@Xt]:4D>KFD'H]8j[M)LL'0oUd^H'Y.8:$b+)FE<oFu^RDh#7\huX_-STY'g3\#4Vm0"2Ud)KDaQJ#u/*EJ8*38\#@<p0pl4SuG$N_13KpW\D0RHH/VhJVE4?]-#*K`~>endstream
+endobj
+xref
+0 43
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000436 00000 n 
+0000000658 00000 n 
+0000000938 00000 n 
+0000001228 00000 n 
+0000001553 00000 n 
+0000001769 00000 n 
+0000002053 00000 n 
+0000002298 00000 n 
+0000002578 00000 n 
+0000002846 00000 n 
+0000003149 00000 n 
+0000003437 00000 n 
+0000003714 00000 n 
+0000004014 00000 n 
+0000004264 00000 n 
+0000004549 00000 n 
+0000004748 00000 n 
+0000004961 00000 n 
+0000005158 00000 n 
+0000005409 00000 n 
+0000005716 00000 n 
+0000006023 00000 n 
+0000006330 00000 n 
+0000006636 00000 n 
+0000006942 00000 n 
+0000007196 00000 n 
+0000007506 00000 n 
+0000007816 00000 n 
+0000008126 00000 n 
+0000008435 00000 n 
+0000008744 00000 n 
+0000008962 00000 n 
+0000009204 00000 n 
+0000009558 00000 n 
+0000009628 00000 n 
+0000009937 00000 n 
+0000010005 00000 n 
+0000012324 00000 n 
+trailer
+<<
+/ID 
+[<ca651d63894a2eaf83e8b3abf96ba432><ca651d63894a2eaf83e8b3abf96ba432>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 39 0 R
+/Root 38 0 R
+/Size 43
+>>
+startxref
+14695
+%%EOF
