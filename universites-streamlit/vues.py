@@ -546,43 +546,67 @@ def bilan(data, _presenting):
 
 
 def staff_per_thousand(data, _presenting):
-    """Enseignants pour 1 000 étudiants, par statut : la baisse de 2024."""
+    """Titulaires et contractuels pour 1 000 étudiants : barres zoomées sur les trois dernières rentrées."""
+    from math import ceil, floor
+    from plotly.subplots import make_subplots
+
     frame = totals(data).loc[list(RECENT)]
-    per = pd.DataFrame({
-        "Titulaires": 1000 * frame.titulaires / frame.inscrits,
-        "Contractuels": 1000 * frame.contractuels / frame.inscrits,
-    })
-    total = per.sum(axis=1)
-    peak = total.idxmax()
-    last = total.index[-1]
-    falls = total.loc[last] < total.loc[peak]
-    tit_peak = per.Titulaires.idxmax()
-    if falls:
-        st.subheader(f"En {last}, l’encadrement recule : {fr(total.loc[peak])} → {fr(total.loc[last])} "
-                     f"enseignants pour 1 000 étudiants")
-    else:
-        st.subheader(f"{fr(total.loc[last])} enseignants pour 1 000 étudiants en {last}")
-    years = [str(year) for year in per.index]
-    chart = figure(x="Rentrée", y="Enseignants pour 1 000 étudiants", barmode="stack")
-    chart.add_bar(x=years, y=per.Titulaires.tolist(), name="Titulaires", marker_color=VIOLET,
-                  texttemplate="%{y:.1f}", textposition="inside", textfont=dict(color=PAPER),
-                  hovertemplate="%{x} · titulaires : %{y:.1f} pour 1 000 étudiants<extra></extra>")
-    chart.add_bar(x=years, y=per.Contractuels.tolist(), name="Contractuels", marker_color=PALE,
-                  texttemplate="%{y:.1f}", textposition="inside", textfont=dict(color=DARK),
-                  hovertemplate="%{x} · contractuels : %{y:.1f} pour 1 000 étudiants<extra></extra>")
-    chart.add_scatter(x=years, y=total.tolist(), mode="text", text=[f"<b>{fr(v)}</b>" for v in total],
-                      textposition="top center", textfont=dict(color=DARK, size=14), showlegend=False,
-                      hoverinfo="skip")
-    if falls:
-        chart.add_annotation(x=len(years) - 1, y=total.loc[last], text=f"{fr(total.loc[last] - total.loc[peak])} en un an"
-                             if peak == last - 1 else f"{fr(total.loc[last] - total.loc[peak])} depuis {peak}",
-                             showarrow=False, yshift=44, font=dict(color=VIOLET, size=13), bgcolor=PAPER,
-                             bordercolor=VIOLET, borderwidth=1, borderpad=3)
-    chart.update_xaxes(type="category", range=[-.5, len(years) - .5])
-    chart.update_yaxes(range=[0, total.max() * 1.3])
-    chart.update_layout(bargap=.35, legend=dict(orientation="h", x=0, y=1.1))
+    first, last = frame.index[0], frame.index[-1]
+    shown = list(frame.index[-3:])
+    per = {
+        "titulaires": 1000 * frame.titulaires / frame.inscrits,
+        "contractuels": 1000 * frame.contractuels / frame.inscrits,
+    }
+    growth = 100 * (frame.contractuels.loc[last] / frame.contractuels.loc[first] - 1)
+    st.subheader(f"Entre {first} et {last}, les contractuels augmentent de {fr(growth)} %, "
+                 f"les titulaires stagnent")
+    st.caption(f"Enseignants pour 1 000 étudiants, rentrées {shown[0]} à {last} · panel de 40 universités")
+
+    panels = (("titulaires", "Titulaires", DARK), ("contractuels", "Contractuels", VIOLET))
+    chart = make_subplots(rows=1, cols=2, horizontal_spacing=.14,
+                          subplot_titles=[f"<b>{label}</b> pour 1 000 étudiants" for _, label, _ in panels])
+    chart.update_annotations(font=dict(color=DARK, size=13), yshift=26)
+    years = [str(year) for year in shown]
+    for col, (key, label, color) in enumerate(panels, start=1):
+        values = per[key].loc[shown]
+        low, high = floor(values.min() - .5), ceil(values.max() + .3)
+        chart.add_bar(x=years, y=(values - low).tolist(), base=low, row=1, col=col, showlegend=False,
+                      marker_color=[PALE] * (len(years) - 1) + [color], width=.6,
+                      text=[f"<b>{fr(v)}</b>" if i == len(years) - 1 else fr(v) for i, v in enumerate(values)],
+                      textposition="outside", textfont=dict(color=DARK, size=14), cliponaxis=False,
+                      customdata=values.tolist(),
+                      hovertemplate=f"%{{x}} · {label.lower()} : %{{customdata:.1f}} pour 1 000 étudiants<extra></extra>")
+        change = values.iloc[-1] - values.iloc[0]
+        axis = "" if col == 1 else str(col)
+        chart.add_annotation(x=1, y=high, xref=f"x{axis}", yref=f"y{axis}", showarrow=False, yshift=14,
+                             text=f"<b>{'+' if change >= 0 else '−'}{fr(abs(change))} depuis {shown[0]}</b>",
+                             font=dict(color=color, size=13))
+        chart.add_annotation(x=0, y=0, xref=f"x{axis} domain", yref=f"y{axis} domain", showarrow=False,
+                             text="≈", xshift=-6, yshift=14, font=dict(color=GRAY, size=16))
+        chart.update_yaxes(range=[low, high], dtick=.5, tickformat=".1f", row=1, col=col)
+        chart.update_xaxes(type="category", row=1, col=col)
+    chart.update_layout(height=380, margin=dict(t=70, l=45, r=10, b=40), bargap=.35,
+                        paper_bgcolor=PAPER, plot_bgcolor=PAPER, separators=", ",
+                        font=dict(color=DARK))
+    chart.update_yaxes(gridcolor="#e6e5e9", tickfont=dict(color=GRAY), zeroline=False)
+    chart.update_xaxes(tickfont=dict(color=DARK, size=13), linecolor=PALE)
     show(chart, "staff_per_1000")
-    st.markdown(f"Les **titulaires** pour 1 000 étudiants baissent depuis {tit_peak} "
-                f"({fr(per.Titulaires.loc[tit_peak])} → {fr(per.Titulaires.loc[last])}) : "
-                f"le recrutement de **contractuels** compense en partie.")
-    st.caption("Enseignants recensés en personnes physiques, rapportés aux inscrits du panel de 40 universités.")
+
+    tit = frame.titulaires.loc[last] - frame.titulaires.loc[first]
+    con = frame.contractuels.loc[last] - frame.contractuels.loc[first]
+    share = {y: 100 * frame.contractuels.loc[y] / (frame.titulaires.loc[y] + frame.contractuels.loc[y]) for y in (first, last)}
+    figures = [
+        (f"{'+' if tit >= 0 else '−'}{fr(abs(tit), 0)}", f"titulaires en quatre ans<br>({fr(frame.titulaires.loc[first], 0)} → {fr(frame.titulaires.loc[last], 0)})", DARK),
+        (f"{'+' if con >= 0 else '−'}{fr(abs(con), 0)}", f"contractuels en quatre ans<br>({fr(frame.contractuels.loc[first], 0)} → {fr(frame.contractuels.loc[last], 0)})", VIOLET),
+        (f"{fr(share[last])} %", f"des enseignants sont contractuels en {last} ({fr(share[first])} % en {first})", VIOLET),
+    ]
+    st.html('<div style="display:flex;gap:18px;flex-wrap:wrap;margin:2px 0 6px">' + "".join(
+        f'<div style="flex:1 1 140px"><div style="font-size:1.9rem;font-weight:700;line-height:1.1;color:{color}">{big}</div>'
+        f'<div style="font-size:.85rem;color:{DARK};line-height:1.35;margin-top:4px">{small}</div></div>'
+        for big, small, color in figures) + "</div>")
+    total = per["titulaires"] + per["contractuels"]
+    st.caption(f"Depuis {shown[0]}, les titulaires pour 1 000 étudiants reculent ({fr(per['titulaires'].loc[shown[0]])} → "
+               f"{fr(per['titulaires'].loc[last])}) et les contractuels compensent en partie. Au total, "
+               f"{fr(total.loc[shown[-2]])} → {fr(total.loc[last])} enseignants pour 1 000 étudiants en {last}. "
+               "Les axes ne partent pas de 0 (≈) pour rendre les écarts visibles. "
+               "Enseignants recensés en personnes physiques.")
